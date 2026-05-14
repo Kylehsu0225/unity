@@ -3,9 +3,12 @@ using UnityEngine.SceneManagement;
 public class GameManager : MonoBehaviour
 {
     bool gamehasended = false;
+    public GameObject completelevelui;
     public void CompleteLevel()
+    
     {
         Debug.Log("Level Completed");
+        completelevelui.SetActive(true);
     }
     public void EndGame()
     {
